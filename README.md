@@ -1,57 +1,39 @@
-<div align="center">
-
+<p align="center">
   <a href="https://ascii.rest/kyoto-dusk/">
     <picture>
-      <img src="./assets/ascii-rest-lantern-lake.gif" width="100%" alt="Kyoto Dusk by ascii.rest — an animated ASCII scene with a cherry tree, a pagoda, a crescent moon and a stone lantern." />
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoto-dusk-still.webp">
+      <img src="./assets/kyoto-dusk.gif" width="100%" alt="Kyoto Dusk by ascii.rest: an ASCII pagoda and cherry tree lit by a stone lantern." />
     </picture>
   </a>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<a name="about"></a>
-
-## ✦ Behind the handle
-
-I'm **Omega** a developer and cybersecurity enthusiast drawn to what happens beneath the interface.
-
-I build with **Rust, Python, JavaScript and Bash**, explore artificial intelligence, and learn security through experimentation. From software and local models to vulnerabilities and system internals, I like turning questions into something I can test.
-
-> **Don't just use technology. Understand it.**
-
-<br />
-
-## ✦ Three domains. One mindset.
-
-<p align="center">
-  <img src="./dev.png" width="270" alt="Development — tools, automation and software; learning through clean code and hands-on experimentation. Rust, Python and JavaScript." />
-  <img src="./sec.png" width="270" alt="Cybersecurity — systems, vulnerabilities and CTFs; understanding how things fail to learn how to secure them. Linux, Bash and security labs." />
-  <img src="./ai.png" width="270" alt="AI and models — exploring machine learning, local AI, neural networks and the engineering behind them. Python, PyTorch and TensorFlow." />
 </p>
 
-<a name="stack"></a>
+<h1 align="center">Omega <sub>@siinomega</sub></h1>
+<p align="center"><em>Curiosity is my compass.</em></p>
 
-## ✦ Security lab
+I build tools in Rust, Python, JavaScript, and Bash. I like looking under the hood, whether I'm tracing how a local model generates its next token or figuring out why a system failed in a security lab.
 
-Learning through **CTFs, hands-on challenges and authorized labs** — understanding the system, finding the weakness, and learning why it exists.
+## Featured project
+
+### [NIA-rs](https://github.com/siinomega/NIA-rs)
+
+A local language-model inference engine I built mostly from scratch in Rust. It reads GGUF models, runs them on an NVIDIA GPU, and provides an interactive terminal chat. I wrote the GGUF parser, sampler, and CUDA kernels to understand what happens between opening the model file and generating the next token.
+
+**Also on GitHub:** [Rust-Curl](https://github.com/siinomega/Rust-Curl), a small HTTP client inspired by curl, and [SysEnum](https://github.com/siinomega/SysEnum), a Bash script that inventories Linux systems for audits.
+
+## What I work on
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.svg" width="270" alt="TryHackMe — my Hearthbleed profile" /></a>
-  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.svg" width="270" alt="Root-Me — my sin-omega profile" /></a>
-  <a href="https://profile.hackthebox.com/profile/01a128b8-5f9e-72dc-a965-e2c9150afc97"><img src="./assets/hackthebox.svg" width="270" alt="Hack The Box — training platform, not a personal profile link" /></a>
+  <img src="./assets/development.webp" width="246" height="198" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  <img src="./assets/cybersecurity.webp" width="246" height="198" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  <img src="./assets/ai-models.webp" width="246" height="198" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
+
+## Security labs
+
+I use CTFs and authorized labs to learn how systems fail and how to secure them.
 
 <p align="center">
-  <sub>Language usage reflects repository code, not a proficiency ranking.<br />Statistics are provided by external services and may be cached or temporarily unavailable.</sub>
+  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="200" height="85" alt="TryHackMe profile: Hearthbleed" /></a>
+  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="200" height="85" alt="Root-Me profile: sin-omega" /></a>
+  <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="85" alt="Hack The Box training platform" /></a>
 </p>
-
-</details>
-
-<br />
-
-<div align="center">
-
-  <img src="./assets/endmark.svg" width="108" height="40" alt="Omega" />
-
-</div>
