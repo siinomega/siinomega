@@ -23,9 +23,9 @@ A local language-model inference engine I built mostly from scratch in Rust. It 
 ## What I work on
 
 <p align="center">
-  <img src="./assets/development.webp" width="246" height="198" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
-  <img src="./assets/cybersecurity.webp" width="246" height="198" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
-  <img src="./assets/ai-models.webp" width="246" height="198" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+  <img src="./assets/dusk-development.webp" width="246" height="179" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  <img src="./assets/dusk-cybersecurity.webp" width="246" height="179" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  <img src="./assets/dusk-ai-models.webp" width="246" height="179" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
 
 ## Security labs
@@ -33,7 +33,7 @@ A local language-model inference engine I built mostly from scratch in Rust. It 
 I use CTFs and authorized labs to learn how systems fail and how to secure them.
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="200" height="85" alt="TryHackMe profile: Hearthbleed" /></a>
-  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="200" height="85" alt="Root-Me profile: sin-omega" /></a>
-  <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="85" alt="Hack The Box training platform" /></a>
+  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/dusk-tryhackme.webp" width="200" height="114" alt="TryHackMe profile: Hearthbleed" /></a>
+  <a href="https://www.root-me.org/sin-omega"><img src="./assets/dusk-root-me.webp" width="200" height="114" alt="Root-Me profile: sin-omega" /></a>
+  <a href="https://www.hackthebox.com/"><img src="./assets/dusk-hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
 </p>
