@@ -26,8 +26,8 @@ I build with **Rust, Python, JavaScript and Bash**, explore artificial intellige
 
 <p align="center">
   <img src="./assets/dev.png" width="270" alt="Development — tools, automation and software; learning through clean code and hands-on experimentation. Rust, Python and JavaScript." />
-  <img src="./assets/cybersecurity.svg" width="270" alt="Cybersecurity — systems, vulnerabilities and CTFs; understanding how things fail to learn how to secure them. Linux, Bash and security labs." />
-  <img src="./assets/artificial-intelligence.svg" width="270" alt="AI and models — exploring machine learning, local AI, neural networks and the engineering behind them. Python, PyTorch and TensorFlow." />
+  <img src="./assets/sec.png" width="270" alt="Cybersecurity — systems, vulnerabilities and CTFs; understanding how things fail to learn how to secure them. Linux, Bash and security labs." />
+  <img src="./assets/ai.png" width="270" alt="AI and models — exploring machine learning, local AI, neural networks and the engineering behind them. Python, PyTorch and TensorFlow." />
 </p>
 
 <a name="stack"></a>
