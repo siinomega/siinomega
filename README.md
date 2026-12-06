@@ -2,8 +2,7 @@
 
   <a href="https://ascii.rest/kyoto-dusk/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kyoto-dusk.png" />
-      <img src="./assets/kyoto-dusk.gif" width="100%" alt="Kyoto Dusk by ascii.rest — an animated ASCII scene with a cherry tree, a pagoda, a crescent moon and a stone lantern." />
+      <img src="./assets/ascii-rest-lantern-lake.gif" width="100%" alt="Kyoto Dusk by ascii.rest — an animated ASCII scene with a cherry tree, a pagoda, a crescent moon and a stone lantern." />
     </picture>
   </a>
 
