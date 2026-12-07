@@ -46,19 +46,19 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
   <a href="https://tryhackme.com/p/Hearthbleed">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tryhackme.webp">
-      <img src="./assets/tryhackme-animated.webp" width="230" height="154" alt="TryHackMe profile: Hearthbleed" />
+      <img src="./assets/tryhackme-animated.webp" width="250" height="175" alt="TryHackMe profile: Hearthbleed" />
     </picture>
   </a>
   <a href="https://www.root-me.org/sin-omega">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/root-me.webp">
-      <img src="./assets/root-me-animated.webp" width="230" height="154" alt="Root-Me profile: sin-omega" />
+      <img src="./assets/root-me-animated.webp" width="250" height="175" alt="Root-Me profile: sin-omega" />
     </picture>
   </a>
   <a href="https://app.hackthebox.com/users/1998592">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hack-the-box.webp">
-      <img src="./assets/hack-the-box-animated.webp" width="230" height="154" alt="Hack The Box training platform" />
+      <img src="./assets/hack-the-box-animated.webp" width="250" height="175" alt="Hack The Box training platform" />
     </picture>
   </a>
 </p>
