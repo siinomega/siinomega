@@ -47,13 +47,4 @@ I practice in CTFs and authorized labs. I look for the assumption a system got w
 - **Local AI and machine learning:** GGUF, CUDA, PyTorch, and TensorFlow.
 - **Development workflow:** Git, GitHub, GitLab, Docker, Postman, Vite, and MongoDB.
 
-## 05 / Security labs
-
-I practice in CTFs and authorized labs. I look for the assumption a system got wrong, then work out what would prevent the same failure.
-
-<p align="center">
-  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="200" height="114" alt="TryHackMe profile: Hearthbleed" /></a>
-  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="200" height="114" alt="Root-Me profile: sin-omega" /></a>
-  <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
-</p>
 
