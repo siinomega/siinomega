@@ -17,7 +17,7 @@
   <img src="./assets/ai-models.webp" width="275" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
 
-<h2 align="center">☆ Selected projects ☆</h2>
+<h2 align="center">☆ Selected project ☆</h2>
 
 <img src="./assets/separator.jpg" width="100%" alt="Kyoto Dusk by ascii.rest: an ASCII pagoda and cherry tree lit by a stone lantern." />
 
