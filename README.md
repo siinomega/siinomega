@@ -9,7 +9,7 @@
 
 <p align="center"><em>Don't just use technology. Understand it.</em></p>
 
-## 01 / What I work on
+# 01 / What I work on
 
 <p align="center">
   <img src="./assets/development.webp" width="250" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
