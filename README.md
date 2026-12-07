@@ -26,11 +26,7 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 - [**Rust-Curl**](https://github.com/siinomega/Rust-Curl): a Rust command-line HTTP client that lets me change request headers and save responses to disk.
 - [**SysEnum**](https://github.com/siinomega/SysEnum): a Bash script that inventories users, services, and configuration on Linux systems during audits.
 
-## 03 / Behind the handle
-
-I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
-
-## 04 / Security labs
+## 03 / Security labs
 
 I practice in CTFs and authorized labs. I look for the assumption a system got wrong, then work out what would prevent the same failure.
 
@@ -40,10 +36,8 @@ I practice in CTFs and authorized labs. I look for the assumption a system got w
   <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
 </p>
 
-## 05 / Tools I use
+## 04 / Behind the handle
 
-- **Development:** Rust, Python, JavaScript, Bash, HTML, and CSS.
-- **Local AI and machine learning:** GGUF, CUDA, PyTorch, and TensorFlow.
-- **Development workflow:** Git, GitHub, GitLab, Docker, Postman, Vite, and MongoDB.
+I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
 
 
