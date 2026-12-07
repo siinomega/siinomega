@@ -10,7 +10,6 @@
 <p align="center"><em>Don't just use technology. Understand it.</em></p>
 
 ## ☆ ~What I work on
-<img src="./assets/separator.jpg" width="250" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
 
 <p align="center">
   <img src="./assets/development.webp" width="250" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
