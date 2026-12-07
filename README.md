@@ -27,12 +27,6 @@
 
 I built NIA-rs mostly from scratch in Rust to see what happens between opening a GGUF file and generating the next token. It runs models on an NVIDIA GPU and lets me chat with them from the terminal. I wrote the GGUF parser, the sampler, and the CUDA kernels. The project README includes benchmarks against llama.cpp and explains where NIA-rs still falls short.
 
-#### Smaller tools
-
-| Project | Stack | What it does |
-| :--- | :---: | :--- |
-| [**Rust-Curl**](https://github.com/siinomega/Rust-Curl) | `Rust` | A command-line HTTP client that lets me change request headers and save responses to disk. |
-| [**SysEnum**](https://github.com/siinomega/SysEnum) | `Bash` | A script that inventories users, services, and configuration on Linux systems during audits. |
 
 <h2 align="center">☆ Security labs ☆</h2>
 
@@ -42,9 +36,9 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 </p>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="200" height="114" alt="TryHackMe profile: Hearthbleed" /></a>
-  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="200" height="114" alt="Root-Me profile: sin-omega" /></a>
-  <a href="https://app.hackthebox.com/users/1998592"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
+  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="230" height="154" alt="TryHackMe profile: Hearthbleed" /></a>
+  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="230" height="154" alt="Root-Me profile: sin-omega" /></a>
+  <a href="https://app.hackthebox.com/users/1998592"><img src="./assets/hack-the-box.webp" width="230" height="154" alt="Hack The Box training platform" /></a>
 </p>
 
 <h2 align="center">☆ Behind the handle ☆</h2>
