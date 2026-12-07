@@ -26,9 +26,9 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 ## 03 / What I work on
 
 <p align="center">
-  <img src="./assets/development.webp" width="246" height="179" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
-  <img src="./assets/cybersecurity.webp" width="246" height="179" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
-  <img src="./assets/ai-models.webp" width="246" height="179" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+  <img src="./assets/development.webp" width="240" height="240" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  <img src="./assets/cybersecurity.webp" width="246" height="240" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  <img src="./assets/ai-models.webp" width="246" height="240" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
 
 ## 04 / Tools I use
