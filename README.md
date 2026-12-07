@@ -7,7 +7,6 @@
   </a>
 </p>
 
-<h1 align="center">Sin Omega <sub>@siinomega</sub></h1>
 <p align="center"><em>Don't just use technology. Understand it.</em></p>
 
 ## 01 / What I work on
