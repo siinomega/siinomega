@@ -13,9 +13,9 @@
 ## 01 / What I work on
 
 <p align="center">
-  <img src="./assets/development.webp" width="240" height="240" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
-  <img src="./assets/cybersecurity.webp" width="246" height="240" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
-  <img src="./assets/ai-models.webp" width="246" height="240" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+  <img src="./assets/development.webp" width="250" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  <img src="./assets/cybersecurity.webp" width="250" height="250" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  <img src="./assets/ai-models.webp" width="250" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
 
 ## 02 / Selected projects
@@ -31,7 +31,17 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 
 I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
 
-## 04 / Tools I use
+## 04 / Security labs
+
+I practice in CTFs and authorized labs. I look for the assumption a system got wrong, then work out what would prevent the same failure.
+
+<p align="center">
+  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="200" height="114" alt="TryHackMe profile: Hearthbleed" /></a>
+  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="200" height="114" alt="Root-Me profile: sin-omega" /></a>
+  <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
+</p>
+
+## 05 / Tools I use
 
 - **Development:** Rust, Python, JavaScript, Bash, HTML, and CSS.
 - **Local AI and machine learning:** GGUF, CUDA, PyTorch, and TensorFlow.
@@ -47,6 +57,3 @@ I practice in CTFs and authorized labs. I look for the assumption a system got w
   <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
 </p>
 
-## 06 / GitHub activity
-
-[GitHub profile and contributions](https://github.com/siinomega) · [All public repositories](https://github.com/siinomega?tab=repositories)
