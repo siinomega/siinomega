@@ -10,9 +10,13 @@
 <h1 align="center">Sin Omega <sub>@siinomega</sub></h1>
 <p align="center"><em>Don't just use technology. Understand it.</em></p>
 
-## 01 / Behind the handle
+## 01 / What I work on
 
-I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
+<p align="center">
+  <img src="./assets/development.webp" width="240" height="240" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  <img src="./assets/cybersecurity.webp" width="246" height="240" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  <img src="./assets/ai-models.webp" width="246" height="240" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+</p>
 
 ## 02 / Selected projects
 
@@ -23,13 +27,9 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 - [**Rust-Curl**](https://github.com/siinomega/Rust-Curl): a Rust command-line HTTP client that lets me change request headers and save responses to disk.
 - [**SysEnum**](https://github.com/siinomega/SysEnum): a Bash script that inventories users, services, and configuration on Linux systems during audits.
 
-## 03 / What I work on
+## 03 / Behind the handle
 
-<p align="center">
-  <img src="./assets/development.webp" width="240" height="240" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
-  <img src="./assets/cybersecurity.webp" width="246" height="240" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
-  <img src="./assets/ai-models.webp" width="246" height="240" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
-</p>
+I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
 
 ## 04 / Tools I use
 
