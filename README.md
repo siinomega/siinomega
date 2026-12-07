@@ -18,6 +18,7 @@
 </p>
 
 <h1 align="center">☆ Selected projects ☆<h1/>
+<img src="./assets/separator.jpg" width="100%" alt="Kyoto Dusk by ascii.rest: an ASCII pagoda and cherry tree lit by a stone lantern." />
 
 ### [NIA-rs](https://github.com/siinomega/NIA-rs) · Local model inference
 
