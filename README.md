@@ -14,15 +14,15 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/development.webp">
-    <img src="./assets/development-animated.webp" width="275" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+    <img src="./assets/development-animated.webp" width="275" height="220" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cybersecurity.webp">
-    <img src="./assets/cybersecurity-animated.webp" width="275" height="250" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+    <img src="./assets/cybersecurity-animated.webp" width="275" height="220" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ai-models.webp">
-    <img src="./assets/ai-models-animated.webp" width="275" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+    <img src="./assets/ai-models-animated.webp" width="275" height="220" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
   </picture>
 </p>
 
