@@ -12,9 +12,18 @@
 <h2 align="center">☆ What I work on ☆</h2>
 
 <p align="center">
-  <img src="./assets/development.webp" width="275" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
-  <img src="./assets/cybersecurity.webp" width="275" height="250" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
-  <img src="./assets/ai-models.webp" width="275" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/development.webp">
+    <img src="./assets/development-animated.webp" width="275" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cybersecurity.webp">
+    <img src="./assets/cybersecurity-animated.webp" width="275" height="250" alt="Cybersecurity: Linux, Bash, CTFs, and authorized security labs." />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ai-models.webp">
+    <img src="./assets/ai-models-animated.webp" width="275" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
+  </picture>
 </p>
 
 <h2 align="center">☆ Selected project ☆</h2>
@@ -34,9 +43,24 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 </p>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hearthbleed"><img src="./assets/tryhackme.webp" width="230" height="154" alt="TryHackMe profile: Hearthbleed" /></a>
-  <a href="https://www.root-me.org/sin-omega"><img src="./assets/root-me.webp" width="230" height="154" alt="Root-Me profile: sin-omega" /></a>
-  <a href="https://app.hackthebox.com/users/1998592"><img src="./assets/hack-the-box.webp" width="230" height="154" alt="Hack The Box training platform" /></a>
+  <a href="https://tryhackme.com/p/Hearthbleed">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tryhackme.webp">
+      <img src="./assets/tryhackme-animated.webp" width="230" height="154" alt="TryHackMe profile: Hearthbleed" />
+    </picture>
+  </a>
+  <a href="https://www.root-me.org/sin-omega">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/root-me.webp">
+      <img src="./assets/root-me-animated.webp" width="230" height="154" alt="Root-Me profile: sin-omega" />
+    </picture>
+  </a>
+  <a href="https://app.hackthebox.com/users/1998592">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hack-the-box.webp">
+      <img src="./assets/hack-the-box-animated.webp" width="230" height="154" alt="Hack The Box training platform" />
+    </picture>
+  </a>
 </p>
 
 <h2 align="center">☆ Behind the handle ☆</h2>
