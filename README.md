@@ -9,7 +9,7 @@
 
 <p align="center"><em>Don't just use technology. Understand it.</em></p>
 
-# 01 / What I work on
+## ☆ What I work on
 
 <p align="center">
   <img src="./assets/development.webp" width="250" height="250" alt="Development: tools, automation, and software in Rust, Python, and JavaScript." />
@@ -17,7 +17,7 @@
   <img src="./assets/ai-models.webp" width="250" height="250" alt="AI and models: local inference, neural networks, Python, PyTorch, and TensorFlow." />
 </p>
 
-## 02 / Selected projects
+## ☆ Selected projects
 
 ### [NIA-rs](https://github.com/siinomega/NIA-rs) · Local model inference
 
@@ -26,7 +26,7 @@ I built NIA-rs mostly from scratch in Rust to see what happens between opening a
 - [**Rust-Curl**](https://github.com/siinomega/Rust-Curl): a Rust command-line HTTP client that lets me change request headers and save responses to disk.
 - [**SysEnum**](https://github.com/siinomega/SysEnum): a Bash script that inventories users, services, and configuration on Linux systems during audits.
 
-## 03 / Security labs
+## ☆ Security labs
 
 I practice in CTFs and authorized labs. I look for the assumption a system got wrong, then work out what would prevent the same failure.
 
@@ -36,7 +36,7 @@ I practice in CTFs and authorized labs. I look for the assumption a system got w
   <a href="https://www.hackthebox.com/"><img src="./assets/hack-the-box.webp" width="200" height="114" alt="Hack The Box training platform" /></a>
 </p>
 
-## 04 / Behind the handle
+## ☆ Behind the handle
 
 I'm **Sin**, a developer interested in systems, security, and how language models run on local hardware. Writing my own tools gives me a way to test what I think I understand, whether that's an HTTP request, a Linux configuration, or a model generating its next token.
 
